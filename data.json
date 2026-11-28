@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-11-28T19:57:16.000Z",
+  "fetched_at": "2026-11-28T23:00:26.000Z",
   "today": "2026-11-28",
   "nitro": {
-    "today_units": 166,
-    "today_sales": 1307.45,
-    "yday_same_time_units": 81,
+    "today_units": 303,
+    "today_sales": 2381.85,
+    "yday_same_time_units": 134,
     "yday_units": 142,
     "yday_sales": 1101.8,
-    "launch_units": 1384,
-    "launch_sales": 10802.01,
-    "best_units": 219,
-    "best_date": "2026-11-19",
-    "store_share_pct": 9.1
+    "launch_units": 1521,
+    "launch_sales": 11876.41,
+    "best_units": 303,
+    "best_date": "2026-11-28",
+    "store_share_pct": 9.6
   },
   "daily": [
     {
@@ -100,8 +100,8 @@
     },
     {
       "date": "2026-11-28",
-      "units": 166,
-      "net_sales": 1307.45,
+      "units": 303,
+      "net_sales": 2381.85,
       "is_today": true
     }
   ],
@@ -128,22 +128,22 @@
     },
     {
       "hour": 12,
-      "today": 46,
+      "today": 49,
       "yesterday": 16
     },
     {
       "hour": 13,
-      "today": 0,
+      "today": 53,
       "yesterday": 18
     },
     {
       "hour": 14,
-      "today": 0,
+      "today": 48,
       "yesterday": 21
     },
     {
       "hour": 15,
-      "today": 0,
+      "today": 33,
       "yesterday": 9
     },
     {
@@ -162,39 +162,39 @@
       "key": "nitro",
       "label": "Nitro Salted Brown Butter Oat Latte",
       "short": "Nitro",
-      "units": 166,
-      "net_sales": 1307.45,
+      "units": 303,
+      "net_sales": 2381.85,
       "yday_units": 142,
       "yday_sales": 1101.8,
-      "launch_units": 1384,
-      "launch_sales": 10802.01
+      "launch_units": 1521,
+      "launch_sales": 11876.41
     },
     {
       "key": "caramel",
       "label": "Caramel Brulee Latte",
       "short": "Caramel Brulee Latte",
-      "units": 16,
-      "net_sales": 114.5,
+      "units": 27,
+      "net_sales": 198,
       "yday_units": 18,
       "yday_sales": 141,
-      "launch_units": 284,
-      "launch_sales": 2171.75
+      "launch_units": 295,
+      "launch_sales": 2255.25
     },
     {
       "key": "marshmallow",
       "label": "Toasted Marshmallow Mocha",
       "short": "Toasted Marshmallow Mocha",
-      "units": 4,
-      "net_sales": 31,
+      "units": 9,
+      "net_sales": 69.5,
       "yday_units": 9,
       "yday_sales": 67.5,
-      "launch_units": 277,
-      "launch_sales": 2101.53
+      "launch_units": 282,
+      "launch_sales": 2140.03
     }
   ],
   "featuredTotal": {
-    "units": 186,
-    "net_sales": 1452.95,
+    "units": 339,
+    "net_sales": 2649.35,
     "yday_units": 169,
     "yday_sales": 1310.3
   },
@@ -205,34 +205,34 @@
       "key": "nitro",
       "label": "Nitro Salted Brown Butter Oat Latte",
       "short": "Nitro",
-      "units": 166,
-      "net_sales": 1307.45,
+      "units": 303,
+      "net_sales": 2381.85,
       "yday_units": 142,
       "yday_sales": 1101.8,
-      "launch_units": 1384,
-      "launch_sales": 10802.01
+      "launch_units": 1521,
+      "launch_sales": 11876.41
     },
     {
       "key": "caramel",
       "label": "Caramel Brulee Latte",
       "short": "Caramel Brulee Latte",
-      "units": 16,
-      "net_sales": 114.5,
+      "units": 27,
+      "net_sales": 198,
       "yday_units": 18,
       "yday_sales": 141,
-      "launch_units": 284,
-      "launch_sales": 2171.75
+      "launch_units": 295,
+      "launch_sales": 2255.25
     },
     {
       "key": "marshmallow",
       "label": "Toasted Marshmallow Mocha",
       "short": "Toasted Marshmallow Mocha",
-      "units": 4,
-      "net_sales": 31,
+      "units": 9,
+      "net_sales": 69.5,
       "yday_units": 9,
       "yday_sales": 67.5,
-      "launch_units": 277,
-      "launch_sales": 2101.53
+      "launch_units": 282,
+      "launch_sales": 2140.03
     }
   ],
   "payback": {
@@ -241,8 +241,8 @@
     "price": 7.9,
     "margin_per_drink": 5.25,
     "breakeven_drinks": 878,
-    "drinks_sold": 1384,
-    "paid_off": 7134.41,
+    "drinks_sold": 1521,
+    "paid_off": 7845.76,
     "remaining": 0,
     "pct_paid": 100,
     "drinks_to_go": 0,
@@ -250,5 +250,5 @@
     "days_to_go": 0,
     "payoff_date": "2026-11-25"
   },
-  "as_of_label": "Sat Nov 28, 12:57pm"
+  "as_of_label": "Sat Nov 28, 4:00pm"
 }
