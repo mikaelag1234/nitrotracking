@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-11-28T19:27:46.000Z",
+  "fetched_at": "2026-11-28T19:57:16.000Z",
   "today": "2026-11-28",
   "nitro": {
-    "today_units": 137,
-    "today_sales": 1078.35,
+    "today_units": 166,
+    "today_sales": 1307.45,
     "yday_same_time_units": 81,
     "yday_units": 142,
     "yday_sales": 1101.8,
-    "launch_units": 1355,
-    "launch_sales": 10572.91,
+    "launch_units": 1384,
+    "launch_sales": 10802.01,
     "best_units": 219,
     "best_date": "2026-11-19",
-    "store_share_pct": 8.9
+    "store_share_pct": 9.1
   },
   "daily": [
     {
@@ -100,8 +100,8 @@
     },
     {
       "date": "2026-11-28",
-      "units": 137,
-      "net_sales": 1078.35,
+      "units": 166,
+      "net_sales": 1307.45,
       "is_today": true
     }
   ],
@@ -128,7 +128,7 @@
     },
     {
       "hour": 12,
-      "today": 17,
+      "today": 46,
       "yesterday": 16
     },
     {
@@ -162,23 +162,23 @@
       "key": "nitro",
       "label": "Nitro Salted Brown Butter Oat Latte",
       "short": "Nitro",
-      "units": 137,
-      "net_sales": 1078.35,
+      "units": 166,
+      "net_sales": 1307.45,
       "yday_units": 142,
       "yday_sales": 1101.8,
-      "launch_units": 1355,
-      "launch_sales": 10572.91
+      "launch_units": 1384,
+      "launch_sales": 10802.01
     },
     {
       "key": "caramel",
       "label": "Caramel Brulee Latte",
       "short": "Caramel Brulee Latte",
-      "units": 13,
-      "net_sales": 95.75,
+      "units": 16,
+      "net_sales": 114.5,
       "yday_units": 18,
       "yday_sales": 141,
-      "launch_units": 281,
-      "launch_sales": 2153
+      "launch_units": 284,
+      "launch_sales": 2171.75
     },
     {
       "key": "marshmallow",
@@ -193,8 +193,8 @@
     }
   ],
   "featuredTotal": {
-    "units": 154,
-    "net_sales": 1205.1,
+    "units": 186,
+    "net_sales": 1452.95,
     "yday_units": 169,
     "yday_sales": 1310.3
   },
@@ -205,23 +205,23 @@
       "key": "nitro",
       "label": "Nitro Salted Brown Butter Oat Latte",
       "short": "Nitro",
-      "units": 137,
-      "net_sales": 1078.35,
+      "units": 166,
+      "net_sales": 1307.45,
       "yday_units": 142,
       "yday_sales": 1101.8,
-      "launch_units": 1355,
-      "launch_sales": 10572.91
+      "launch_units": 1384,
+      "launch_sales": 10802.01
     },
     {
       "key": "caramel",
       "label": "Caramel Brulee Latte",
       "short": "Caramel Brulee Latte",
-      "units": 13,
-      "net_sales": 95.75,
+      "units": 16,
+      "net_sales": 114.5,
       "yday_units": 18,
       "yday_sales": 141,
-      "launch_units": 281,
-      "launch_sales": 2153
+      "launch_units": 284,
+      "launch_sales": 2171.75
     },
     {
       "key": "marshmallow",
@@ -241,8 +241,8 @@
     "price": 7.9,
     "margin_per_drink": 5.25,
     "breakeven_drinks": 878,
-    "drinks_sold": 1355,
-    "paid_off": 6982.16,
+    "drinks_sold": 1384,
+    "paid_off": 7134.41,
     "remaining": 0,
     "pct_paid": 100,
     "drinks_to_go": 0,
@@ -250,5 +250,5 @@
     "days_to_go": 0,
     "payoff_date": "2026-11-25"
   },
-  "as_of_label": "Sat Nov 28, 12:27pm"
+  "as_of_label": "Sat Nov 28, 12:57pm"
 }
