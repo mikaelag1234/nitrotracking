@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-11-28T23:00:26.000Z",
+  "fetched_at": "2026-11-29T05:05:06.000Z",
   "today": "2026-11-28",
   "nitro": {
-    "today_units": 303,
-    "today_sales": 2381.85,
-    "yday_same_time_units": 134,
+    "today_units": 344,
+    "today_sales": 2701.8,
+    "yday_same_time_units": 142,
     "yday_units": 142,
     "yday_sales": 1101.8,
-    "launch_units": 1521,
-    "launch_sales": 11876.41,
-    "best_units": 303,
+    "launch_units": 1562,
+    "launch_sales": 12196.36,
+    "best_units": 344,
     "best_date": "2026-11-28",
-    "store_share_pct": 9.6
+    "store_share_pct": 9.8
   },
   "daily": [
     {
@@ -100,8 +100,8 @@
     },
     {
       "date": "2026-11-28",
-      "units": 303,
-      "net_sales": 2381.85,
+      "units": 344,
+      "net_sales": 2701.8,
       "is_today": true
     }
   ],
@@ -143,17 +143,17 @@
     },
     {
       "hour": 15,
-      "today": 33,
+      "today": 37,
       "yesterday": 9
     },
     {
       "hour": 16,
-      "today": 0,
+      "today": 28,
       "yesterday": 5
     },
     {
       "hour": 17,
-      "today": 0,
+      "today": 9,
       "yesterday": 8
     }
   ],
@@ -162,12 +162,12 @@
       "key": "nitro",
       "label": "Nitro Salted Brown Butter Oat Latte",
       "short": "Nitro",
-      "units": 303,
-      "net_sales": 2381.85,
+      "units": 344,
+      "net_sales": 2701.8,
       "yday_units": 142,
       "yday_sales": 1101.8,
-      "launch_units": 1521,
-      "launch_sales": 11876.41
+      "launch_units": 1562,
+      "launch_sales": 12196.36
     },
     {
       "key": "caramel",
@@ -184,17 +184,17 @@
       "key": "marshmallow",
       "label": "Toasted Marshmallow Mocha",
       "short": "Toasted Marshmallow Mocha",
-      "units": 9,
-      "net_sales": 69.5,
+      "units": 10,
+      "net_sales": 77,
       "yday_units": 9,
       "yday_sales": 67.5,
-      "launch_units": 282,
-      "launch_sales": 2140.03
+      "launch_units": 283,
+      "launch_sales": 2147.53
     }
   ],
   "featuredTotal": {
-    "units": 339,
-    "net_sales": 2649.35,
+    "units": 381,
+    "net_sales": 2976.8,
     "yday_units": 169,
     "yday_sales": 1310.3
   },
@@ -205,12 +205,12 @@
       "key": "nitro",
       "label": "Nitro Salted Brown Butter Oat Latte",
       "short": "Nitro",
-      "units": 303,
-      "net_sales": 2381.85,
+      "units": 344,
+      "net_sales": 2701.8,
       "yday_units": 142,
       "yday_sales": 1101.8,
-      "launch_units": 1521,
-      "launch_sales": 11876.41
+      "launch_units": 1562,
+      "launch_sales": 12196.36
     },
     {
       "key": "caramel",
@@ -227,12 +227,12 @@
       "key": "marshmallow",
       "label": "Toasted Marshmallow Mocha",
       "short": "Toasted Marshmallow Mocha",
-      "units": 9,
-      "net_sales": 69.5,
+      "units": 10,
+      "net_sales": 77,
       "yday_units": 9,
       "yday_sales": 67.5,
-      "launch_units": 282,
-      "launch_sales": 2140.03
+      "launch_units": 283,
+      "launch_sales": 2147.53
     }
   ],
   "payback": {
@@ -241,8 +241,8 @@
     "price": 7.9,
     "margin_per_drink": 5.25,
     "breakeven_drinks": 878,
-    "drinks_sold": 1521,
-    "paid_off": 7845.76,
+    "drinks_sold": 1562,
+    "paid_off": 8057.06,
     "remaining": 0,
     "pct_paid": 100,
     "drinks_to_go": 0,
@@ -250,5 +250,5 @@
     "days_to_go": 0,
     "payoff_date": "2026-11-25"
   },
-  "as_of_label": "Sat Nov 28, 4:00pm"
+  "as_of_label": "Sat Nov 28, 10:04pm (day closed)"
 }
