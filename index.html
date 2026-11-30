@@ -32,6 +32,11 @@ svg .val{fill:var(--fg)}svg .name{font-size:12px}svg .name.hi{fill:var(--fg);fon
 .legend{display:flex;gap:14px;font-size:.8rem;color:var(--muted);margin-top:6px}
 .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px;background:var(--accent)}
 .sw.line{height:3px;vertical-align:2px;background:var(--muted-bar)}
+.tbl{overflow-x:auto;margin-top:14px}
+table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{font-size:.75rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+.num{text-align:right}
 .error{border:1px solid var(--bad);color:var(--bad);border-radius:12px;padding:14px 18px}
 </style>
 </head>
@@ -83,8 +88,35 @@ function ranking(rows) {
   return s + '</svg>';
 }
 
+function weeks(daily, pb) {
+  const costOn = k => (pb.cost_change_date && k < pb.cost_change_date ? pb.old_cost_per_drink : pb.cost_per_drink);
+  const out = [];
+  for (const x of daily) {
+    const dt = new Date(x.date + 'T00:00:00Z'), dow = (dt.getUTCDay() + 6) % 7;
+    const start = new Date(dt.getTime() - dow * 864e5).toISOString().slice(0, 10);
+    let w = out.find(o => o.start === start);
+    if (!w) { w = {start, end: new Date(Date.parse(start + 'T00:00:00Z') + 6 * 864e5).toISOString().slice(0, 10), units: 0, sales: 0, on: 0, days: 0, partial: false}; out.push(w); }
+    w.units += x.units; w.sales += x.net_sales; w.days++; w.cost = (w.cost || 0) + x.units * costOn(x.date);
+    if (x.units >= 5) w.on++;
+    if (x.is_today && dow !== 6) w.partial = true;
+  }
+  out.forEach((w, i) => {
+    w.contrib = w.sales - w.cost;
+    w.avg = w.on ? Math.round(w.units / w.on) : null;
+    if (w.days < 7) w.partial = true;
+    const p = out[i - 1];
+    w.change = p && p.units >= 20 ? (w.units - p.units) / p.units * 100 : null;
+  });
+  return out;
+}
+
+function weekTable(ws) {
+  const rows = ws.map(w => `<tr><td>${day(w.start)} to ${day(w.end)}${w.partial ? ' <span class="note">(partial)</span>' : ''}</td><td class="num">${int(w.units)}</td><td class="num">${money(w.sales)}</td><td class="num">${w.on}</td><td class="num">${w.avg == null ? '—' : int(w.avg)}</td><td class="num">${money(w.contrib)}</td><td class="num ${w.change > 0 ? 'up' : w.change < 0 ? 'down' : ''}">${w.change == null ? '—' : (w.change > 0 ? '+' : '') + Math.round(w.change) + '%'}</td></tr>`).join('');
+  return `<div class="tbl"><table><thead><tr><th>Week (Mon to Sun)</th><th class="num">Nitros</th><th class="num">Net sales</th><th class="num">Days on</th><th class="num">Avg a day on</th><th class="num">After drink cost</th><th class="num">vs last week</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+
 function render(d) {
-  const n = d.nitro, pb = d.payback;
+  const n = d.nitro, pb = d.payback, ws = weeks(d.daily, pb);
   const diff = n.today_units - n.yday_same_time_units;
   const word = diff > 0 ? 'ahead of' : diff < 0 ? 'behind' : 'level with';
   const cls = diff > 0 ? 'up' : diff < 0 ? 'down' : '';
@@ -112,7 +144,7 @@ function render(d) {
   </section>
   <section>
     <h2>Paying off the nitro equipment</h2>
-    <p class="note">Every nitro sold at ${money(pb.price)} costs ${money(pb.cost_per_drink)} to make, leaving ${money(pb.margin_per_drink)} toward the ${money(pb.equipment)} equipment investment. Only nitro sales count.</p>
+    <p class="note">Every nitro sold at ${money(pb.price)} costs ${money(pb.cost_per_drink)} to make${pb.cost_change_date ? ` (${money(pb.old_cost_per_drink)} before ${day(pb.cost_change_date)})` : ''}, leaving ${money(pb.margin_per_drink)} toward the ${money(pb.equipment)} equipment investment. Only nitro sales count.</p>
     <div class="card mt">
       <div class="row"><div><div class="label">Paid off so far</div><span class="big">${money(pb.paid_off)}</span></div>
       <div class="right"><div class="label">Still to go</div><span class="big">${money(pb.remaining)}</span></div></div>
@@ -123,7 +155,7 @@ function render(d) {
       ${card('Drinks to break even', int(pb.breakeven_drinks), 'total, at full price')}
       ${card('Drinks still needed', int(pb.drinks_to_go), 'from here')}
       ${card('Current pace', pb.avg_per_day == null ? '—' : pb.avg_per_day, 'a day, average of full days it was on (5+ sold)')}
-      ${card('Paid off around', day(pb.payoff_date), `${int(pb.days_to_go)} more days at this pace`)}
+      ${pb.remaining > 0 ? card('Paid off around', day(pb.payoff_date), `${int(pb.days_to_go)} more days at this pace`) : card('Paid off', day(pb.payoff_date), `${money(pb.paid_off - pb.equipment)} earned above the equipment cost since`)}
     </div>
     <details class="mt"><summary>Equipment breakdown</summary><ul>
       ${EQUIPMENT.map(([k, v]) => `<li>${esc(k)}: ${money(v)}</li>`).join('')}
@@ -137,6 +169,9 @@ function render(d) {
       <div class="legend"><span><i class="sw"></i>Today</span><span><i class="sw line"></i>Yesterday</span></div>
       ${bars(d.todayHourly.map(h => ({label: hr(h.hour), value: h.today, ref: h.yesterday, tip: `${hr(h.hour)}: today ${h.today}, yesterday ${h.yesterday}`})), 'Nitro units per hour today, yesterday as markers', true)}</div>
   </section>
+  <section class="card"><h2>Week by week</h2><p class="note">Weeks run Monday to Sunday. "Days on" counts days with 5+ nitros sold. "After drink cost" is net sales minus the cost to make each drink.</p>
+    ${bars(ws.map(w => ({label: day(w.start), value: w.units, faded: w.partial, tip: `Week of ${day(w.start)}: ${int(w.units)} sold, ${money(w.sales)}`})), 'Nitro units sold per week')}
+    ${weekTable(ws)}</section>
   <section class="card"><h2>Featured drinks at Mount Pleasant since Nov 14</h2><p class="note">Units sold, with net sales. Nitro is highlighted.</p>${ranking(d.byLaunch)}</section>
   <details><summary>How these numbers work</summary><ul>
     <li>Net sales are after discounts and comps, before tax and tips.</li>
