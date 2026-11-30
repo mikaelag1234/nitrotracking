@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-11-29T05:05:06.000Z",
-  "today": "2026-11-28",
+  "fetched_at": "2026-11-30T06:00:00.000Z",
+  "today": "2026-11-29",
   "nitro": {
-    "today_units": 344,
-    "today_sales": 2701.8,
-    "yday_same_time_units": 142,
-    "yday_units": 142,
-    "yday_sales": 1101.8,
-    "launch_units": 1562,
-    "launch_sales": 12196.36,
+    "today_units": 238,
+    "today_sales": 1853.15,
+    "yday_same_time_units": 344,
+    "yday_units": 344,
+    "yday_sales": 2701.8,
+    "launch_units": 1800,
+    "launch_sales": 14049.51,
     "best_units": 344,
     "best_date": "2026-11-28",
-    "store_share_pct": 9.8
+    "store_share_pct": 10.4
   },
   "daily": [
     {
@@ -102,59 +102,65 @@
       "date": "2026-11-28",
       "units": 344,
       "net_sales": 2701.8,
+      "is_today": false
+    },
+    {
+      "date": "2026-11-29",
+      "units": 238,
+      "net_sales": 1853.15,
       "is_today": true
     }
   ],
   "todayHourly": [
     {
       "hour": 8,
-      "today": 12,
-      "yesterday": 19
+      "today": 8,
+      "yesterday": 12
     },
     {
       "hour": 9,
-      "today": 18,
-      "yesterday": 19
-    },
-    {
-      "hour": 10,
-      "today": 48,
-      "yesterday": 17
-    },
-    {
-      "hour": 11,
-      "today": 42,
-      "yesterday": 10
-    },
-    {
-      "hour": 12,
-      "today": 49,
-      "yesterday": 16
-    },
-    {
-      "hour": 13,
-      "today": 53,
+      "today": 15,
       "yesterday": 18
     },
     {
+      "hour": 10,
+      "today": 39,
+      "yesterday": 48
+    },
+    {
+      "hour": 11,
+      "today": 23,
+      "yesterday": 42
+    },
+    {
+      "hour": 12,
+      "today": 22,
+      "yesterday": 49
+    },
+    {
+      "hour": 13,
+      "today": 60,
+      "yesterday": 53
+    },
+    {
       "hour": 14,
-      "today": 48,
-      "yesterday": 21
+      "today": 23,
+      "yesterday": 48
     },
     {
       "hour": 15,
-      "today": 37,
-      "yesterday": 9
+      "today": 22,
+      "yesterday": 37
     },
     {
       "hour": 16,
-      "today": 28,
-      "yesterday": 5
+      "today": 21,
+      "yesterday": 28
     },
     {
       "hour": 17,
-      "today": 9,
-      "yesterday": 8
+      "today": 5,
+      "yesterday": 9
     }
   ],
   "featured": [
@@ -162,41 +168,41 @@
       "key": "nitro",
       "label": "Nitro Salted Brown Butter Oat Latte",
       "short": "Nitro",
-      "units": 344,
-      "net_sales": 2701.8,
-      "yday_units": 142,
-      "yday_sales": 1101.8,
-      "launch_units": 1562,
-      "launch_sales": 12196.36
+      "units": 238,
+      "net_sales": 1853.15,
+      "yday_units": 344,
+      "yday_sales": 2701.8,
+      "launch_units": 1800,
+      "launch_sales": 14049.51
     },
     {
       "key": "caramel",
       "label": "Caramel Brulee Latte",
       "short": "Caramel Brulee Latte",
-      "units": 27,
-      "net_sales": 198,
-      "yday_units": 18,
-      "yday_sales": 141,
-      "launch_units": 295,
-      "launch_sales": 2255.25
+      "units": 30,
+      "net_sales": 231,
+      "yday_units": 27,
+      "yday_sales": 198,
+      "launch_units": 325,
+      "launch_sales": 2486.25
     },
     {
       "key": "marshmallow",
       "label": "Toasted Marshmallow Mocha",
       "short": "Toasted Marshmallow Mocha",
-      "units": 10,
-      "net_sales": 77,
-      "yday_units": 9,
-      "yday_sales": 67.5,
-      "launch_units": 283,
-      "launch_sales": 2147.53
+      "units": 17,
+      "net_sales": 129.5,
+      "yday_units": 10,
+      "yday_sales": 77,
+      "launch_units": 300,
+      "launch_sales": 2277.03
     }
   ],
   "featuredTotal": {
-    "units": 381,
-    "net_sales": 2976.8,
-    "yday_units": 169,
-    "yday_sales": 1310.3
+    "units": 285,
+    "net_sales": 2213.65,
+    "yday_units": 381,
+    "yday_sales": 2976.8
   },
   "nitroRank": 1,
   "leader": "Nitro",
@@ -205,34 +211,34 @@
       "key": "nitro",
       "label": "Nitro Salted Brown Butter Oat Latte",
       "short": "Nitro",
-      "units": 344,
-      "net_sales": 2701.8,
-      "yday_units": 142,
-      "yday_sales": 1101.8,
-      "launch_units": 1562,
-      "launch_sales": 12196.36
+      "units": 238,
+      "net_sales": 1853.15,
+      "yday_units": 344,
+      "yday_sales": 2701.8,
+      "launch_units": 1800,
+      "launch_sales": 14049.51
     },
     {
       "key": "caramel",
       "label": "Caramel Brulee Latte",
       "short": "Caramel Brulee Latte",
-      "units": 27,
-      "net_sales": 198,
-      "yday_units": 18,
-      "yday_sales": 141,
-      "launch_units": 295,
-      "launch_sales": 2255.25
+      "units": 30,
+      "net_sales": 231,
+      "yday_units": 27,
+      "yday_sales": 198,
+      "launch_units": 325,
+      "launch_sales": 2486.25
     },
     {
       "key": "marshmallow",
       "label": "Toasted Marshmallow Mocha",
       "short": "Toasted Marshmallow Mocha",
-      "units": 10,
-      "net_sales": 77,
-      "yday_units": 9,
-      "yday_sales": 67.5,
-      "launch_units": 283,
-      "launch_sales": 2147.53
+      "units": 17,
+      "net_sales": 129.5,
+      "yday_units": 10,
+      "yday_sales": 77,
+      "launch_units": 300,
+      "launch_sales": 2277.03
     }
   ],
   "payback": {
@@ -241,14 +247,14 @@
     "price": 7.9,
     "margin_per_drink": 5.25,
     "breakeven_drinks": 878,
-    "drinks_sold": 1562,
-    "paid_off": 8057.06,
+    "drinks_sold": 1800,
+    "paid_off": 9279.51,
     "remaining": 0,
     "pct_paid": 100,
     "drinks_to_go": 0,
-    "avg_per_day": 110.6,
+    "avg_per_day": 130.1,
     "days_to_go": 0,
     "payoff_date": "2026-11-25"
   },
-  "as_of_label": "Sat Nov 28, 10:04pm (day closed)"
+  "as_of_label": "Sun Nov 29 (full day, closed)"
 }
